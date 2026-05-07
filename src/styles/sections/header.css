@@ -1,0 +1,70 @@
+/* header.css */
+#main-header {
+    height: 72px;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: rgba(13, 17, 23, 0.7);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.nav-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.nav-left, .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 16px;
+    margin-left: 10px;
+}
+
+.nav-menu a {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-main);
+    opacity: 0.8;
+}
+
+.nav-menu a:hover {
+    opacity: 1;
+}
+
+.search-box input {
+    background-color: var(--bg-dark);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 5px 12px;
+    color: var(--text-main);
+    font-size: 14px;
+    width: 240px;
+    transition: var(--transition);
+}
+
+.search-box input:focus {
+    width: 300px;
+    border-color: var(--accent-blue);
+    outline: none;
+}
+
+.nav-link {
+    font-size: 14px;
+}
+
+.btn-outline {
+    border: 1px solid var(--text-main);
+    padding: 6px 12px;
+    font-size: 14px;
+}

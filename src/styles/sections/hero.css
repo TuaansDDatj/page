@@ -1,0 +1,198 @@
+/* ==== Tổng quan khoảng cách giữa các section ==== */
+
+/* Section container chung */
+.section {
+    padding: 80px 0; /* khoảng cách trên và dưới mỗi section */
+    width: 100%;
+}
+
+/* Đánh dấu các section trong HTML (thêm class "section") */
+/* VD: <section id="pain" class="section features"> ... */
+
+/* Điều chỉnh khoảng cách trong Hero */
+.hero {
+    padding-top: 140px; /* tăng không gian trên */
+    padding-bottom: 120px;
+}
+
+.badge-new {
+    margin-bottom: 24px; /* giảm chút để gần tiêu đề hơn */
+}
+
+.hero-title {
+    margin-bottom: 24px; /* đồng nhất với các phần khác */
+}
+
+.hero-desc {
+    margin-bottom: 36px; /* giảm nhẹ */
+}
+
+.hero-actions {
+    margin-bottom: 48px; /* khoảng cách giữa CTA và phần hình */
+}
+
+/* Điều chỉnh khoảng cách cho các section nội dung (features, themes, testimonials, curriculum, …) */
+.features, .themes, .testimonials, .curriculum, .faq, .pricing, .bonus, .diff, .final-cta {
+    margin-top: 0; /* loại bỏ margin thừa nếu có */
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+/* Responsive adjustments giảm khoảng cách trên mobile */
+@media (max-width: 768px) {
+    .section {
+        padding: 60px 0;
+    }
+    .hero-title {
+        font-size: 48px;
+    }
+    .hero-desc {
+        font-size: 18px;
+    }
+}
+
+.hero {
+    position: relative;
+    padding: 160px 0 120px;
+    text-align: center;
+    overflow: hidden;
+    background-color: var(--bg-dark);
+}
+
+/* Glow Effects */
+.glow-top-left {
+    position: absolute;
+    top: -20%;
+    left: -10%;
+    width: 60%;
+    height: 60%;
+    background: var(--glow-purple);
+    z-index: 0;
+    filter: blur(120px);
+    opacity: 0.8;
+    pointer-events: none;
+}
+
+.glow-top-right {
+    position: absolute;
+    top: -20%;
+    right: -10%;
+    width: 60%;
+    height: 60%;
+    background: var(--glow-blue);
+    z-index: 0;
+    filter: blur(120px);
+    opacity: 0.8;
+    pointer-events: none;
+}
+
+/* Hero Wrapper */
+.hero-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+/* Badge */
+.badge-new {
+    background: rgba(188, 140, 255, 0.1);
+    color: var(--accent-purple);
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 28px;
+    border: 1px solid rgba(188, 140, 255, 0.3);
+    letter-spacing: 0.02em;
+}
+
+/* Title */
+.hero-title {
+    font-size: 72px;
+    line-height: 1.08;
+    max-width: 1000px;
+    margin-bottom: 28px;
+    background: linear-gradient(180deg, #ffffff 0%, rgba(255, 255, 255, 0.65) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+}
+
+.hero-title span {
+    background: linear-gradient(135deg, var(--accent-purple), var(--accent-blue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Description */
+.hero-desc {
+    font-size: 22px;
+    color: var(--text-muted);
+    max-width: 760px;
+    margin-bottom: 48px;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+/* CTA Area */
+.hero-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 60px;
+}
+
+.price-tag {
+    font-size: 16px;
+    color: var(--text-muted);
+}
+
+.price-tag span {
+    color: var(--accent-pink);
+    font-weight: 700;
+    font-size: 22px;
+}
+
+.price-tag small {
+    font-size: 14px;
+    opacity: 0.7;
+    text-decoration: line-through;
+}
+
+/* Hero Visual */
+.hero-visual {
+    position: relative;
+    width: 100%;
+    max-width: 1100px;
+    padding: 1px;
+    background: linear-gradient(135deg, rgba(188, 140, 255, 0.3) 0%, rgba(88, 166, 255, 0.3) 100%);
+    border-radius: 14px;
+}
+
+.mockup-window {
+    background: #0d1117;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 50px 120px rgba(0, 0, 0, 0.6);
+}
+
+.mockup-window img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 40px;
+    }
+
+    .hero-desc {
+        font-size: 18px;
+    }
+}
