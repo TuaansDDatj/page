@@ -56,6 +56,26 @@
     font-weight: bold;
 }
 
+.benefit-list {
+    margin-bottom: 32px;
+    list-style: none;
+}
+
+.benefit-list li {
+    margin-bottom: 12px;
+    padding-left: 28px;
+    position: relative;
+    color: var(--text-main);
+}
+
+.benefit-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #4ade80; /* Green check */
+    font-weight: bold;
+}
+
 .key-message {
     background: linear-gradient(90deg, var(--accent-purple), var(--accent-blue));
     padding: 16px 24px;
