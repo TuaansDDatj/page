@@ -1,8 +1,27 @@
 /* main.js - Hệ thống Landing Page Tự động hóa */
 
 document.addEventListener('DOMContentLoaded', () => {
-    // 1. Back to Top Logic
+    // 1. Back to Top & Menu Logic
     const backToTop = document.getElementById('back-to-top');
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navMenu = document.querySelector('.nav-menu');
+
+    // Toggle Mobile Menu
+    if (menuToggle) {
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Đóng menu khi click vào link
+        navMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+    }
+
     window.addEventListener('scroll', () => {
         if (window.scrollY > 500) backToTop.classList.add('show');
         else backToTop.classList.remove('show');

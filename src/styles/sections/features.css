@@ -129,18 +129,39 @@
 }
 
 /* Responsive */
-@media (max-width: 968px) {
-    .feature-row, .feature-row.reverse {
-        flex-direction: column;
+@media (max-width: 992px) {
+    .feature-row {
+        flex-direction: column !important;
         text-align: center;
         gap: 40px;
     }
-    
-    .feature-title {
-        font-size: 36px;
+
+    .feature-content {
+        max-width: 100%;
     }
 
-    .stats-list {
-        justify-content: center;
+    .feature-visual {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .benefit-list {
+        text-align: left;
+        display: inline-block;
+    }
+}
+
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 32px;
+    }
+
+    .section-desc {
+        font-size: 16px;
+    }
+
+    .feature-title {
+        font-size: 28px;
+        text-align: center;
     }
 }
