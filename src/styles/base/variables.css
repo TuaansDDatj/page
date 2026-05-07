@@ -11,6 +11,7 @@
     --accent-blue: #58a6ff;
     --accent-pink: #ff7b72;
     --accent-green: #3fb950;
+    --primary-color: var(--accent-purple);
     
     --btn-bg: #21262d;
     --btn-hover: #30363d;

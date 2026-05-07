@@ -1,0 +1,87 @@
+/* animations.css */
+
+/* Keyframes */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+@keyframes pulse-glow {
+    0% { box-shadow: 0 0 0 0 rgba(188, 140, 255, 0.4); }
+    70% { box-shadow: 0 0 0 20px rgba(188, 140, 255, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(188, 140, 255, 0); }
+}
+
+/* Reveal Classes (trạng thái ban đầu) */
+.reveal {
+    opacity: 0;
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-up { transform: translateY(40px); }
+.reveal-left { transform: translateX(-40px); }
+.reveal-right { transform: translateX(40px); }
+
+/* Khi active (trạng thái sau khi scroll tới) */
+.reveal.active {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+/* Delay helpers */
+.delay-100 { transition-delay: 0.1s; }
+.delay-200 { transition-delay: 0.2s; }
+.delay-300 { transition-delay: 0.3s; }
+.delay-400 { transition-delay: 0.4s; }
+
+/* Floating animation for visuals */
+.float-anim {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Hover effects nâng cao */
+.hover-lift {
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1); /* Mặc định */
+}
+
+.hover-lift:hover {
+    transform: none; /* Bỏ nhấc bổng */
+    border-color: var(--primary-color);
+    box-shadow: 0 0 20px rgba(188, 140, 255, 0.2);
+    background: rgba(255, 255, 255, 0.05);
+}

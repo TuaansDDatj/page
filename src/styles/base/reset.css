@@ -76,6 +76,19 @@ img {
     background-color: rgba(255, 255, 255, 0.05);
 }
 
+.btn-secondary {
+    background-color: rgba(255, 255, 255, 0.03);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-secondary:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 20px rgba(188, 140, 255, 0.3);
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+}
+
 /* Typography Enhancements */
 h1, h2, h3 {
     font-family: 'Lexend', sans-serif;

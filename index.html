@@ -17,6 +17,9 @@
     <link rel="stylesheet" href="src/styles/sections/curriculum.css">
     <link rel="stylesheet" href="src/styles/sections/differentiation.css">
     <link rel="stylesheet" href="src/styles/sections/bonus.css">
+    <link rel="stylesheet" href="src/styles/base/animations.css">
+    <link rel="stylesheet" href="src/styles/components/feature-slider.css">
+    <link rel="stylesheet" href="src/styles/components/back-to-top.css">
 </head>
 <body>
 <div id="app">
@@ -49,15 +52,14 @@
         <div class="glow-top-left"></div>
         <div class="glow-top-right"></div>
         <div class="container hero-wrapper">
-            <div class="badge-new">Chương trình thực chiến 3 ngày — 6 buổi</div>
-            <h1 class="hero-title">Biến công việc kinh doanh thật của bạn thành <span>thương hiệu online</span> có khách hàng</h1>
-            <p class="hero-desc">Bạn không cần trở thành KOL để bán hàng online. Đưa giá trị thật, câu chuyện thật của mình lên video ngắn — để khách hàng hiểu, tin và mua hàng từ bạn.</p>
+            <div class="badge-new reveal reveal-up">Chương trình thực chiến 3 ngày — 6 buổi</div>
+            <h1 class="hero-title reveal reveal-up delay-100">Biến công việc kinh doanh thật của bạn thành <span>thương hiệu online</span> có khách hàng</h1>
+            <p class="hero-desc reveal reveal-up delay-200">Bạn không cần trở thành KOL để bán hàng online. Đưa giá trị thật, câu chuyện thật của mình lên video ngắn — để khách hàng hiểu, tin và mua hàng từ bạn.</p>
             <div class="hero-actions">
                 <a href="#pricing" class="btn btn-primary">Đăng ký giữ chỗ ngay</a>
                 <div class="price-tag">Ưu đãi tháng 5: <span>5.858.000đ</span> <small>(Gốc: 12.000.000đ)</small></div>
             </div>
-            <div class="hero-visual">
-                <div class="mockup-window">
+            <div class="hero-visual reveal reveal-up float-anim delay-300">
                     <img src="src/assets/images/Ảnh (1).jpg" alt="Thương hiệu chuyển đổi">
                 </div>
             </div>
@@ -74,7 +76,7 @@
     <!-- ==================== PAIN POINT ==================== -->
     <section id="pain" class="features">
         <div class="container">
-            <div class="feature-row">
+            <div class="feature-row reveal reveal-up">
                 <div class="feature-content">
                     <h2 class="feature-title">Bạn biết mình cần lên online, nhưng vẫn chưa bắt đầu được?</h2>
                     <p class="feature-desc">Bạn đã có sản phẩm, có kinh nghiệm, có khách hàng thật. Nhưng doanh thu đang chững lại, khách mới khó hơn, thị trường online thay đổi quá nhanh.</p>
@@ -89,8 +91,13 @@
                     </ul>
                     <div class="key-message">Bạn không kém. Bạn chỉ chưa có phương pháp phù hợp để đưa giá trị thật của mình lên online.</div>
                 </div>
-                <div class="feature-visual">
-                    <img src="src/assets/images/Ảnh (2).jpg" alt="Pain Point" class="rounded">
+                <div class="feature-visual" data-category="pain">
+                    <div class="slider-track">
+                        <!-- Ảnh sẽ được nạp tự động từ thư mục /pain -->
+                    </div>
+                    <button class="slide-btn prev">←</button>
+                    <button class="slide-btn next">→</button>
+                    <div class="slider-dots"></div>
                 </div>
             </div>
         </div>
@@ -99,7 +106,7 @@
     <!-- ==================== PROGRAM INTRO ==================== -->
     <section id="intro" class="features">
         <div class="container">
-            <div class="feature-row" style="margin-bottom: 60px;">
+            <div class="feature-row reveal reveal-up" style="margin-bottom: 60px;">
                 <div class="feature-content">
                     <h2 class="feature-title">Thương hiệu chuyển đổi là gì?</h2>
                     <p class="feature-desc">Là chương trình giúp người kinh doanh nhỏ chuyển mình từ bán hàng truyền thống sang xây thương hiệu online bằng video ngắn. Không phải khóa học TikTok đại trà, không bắt bạn trở thành KOL, không yêu cầu bạn phải diễn hay nói thật giỏi.</p>
@@ -112,13 +119,18 @@
                         <li>Biết biến nội dung thành niềm tin, inbox và doanh thu.</li>
                     </ul>
                 </div>
-                <div class="feature-visual">
-                    <img src="src/assets/images/Ảnh (5).jpg" alt="Thương hiệu chuyển đổi" class="rounded">
+                <div class="feature-visual" data-category="intro">
+                    <div class="slider-track">
+                        <!-- Ảnh sẽ được nạp tự động từ thư mục /intro -->
+                    </div>
+                    <button class="slide-btn prev">←</button>
+                    <button class="slide-btn next">→</button>
+                    <div class="slider-dots"></div>
                 </div>
             </div>
             
-            <div class="grid-3" style="margin-top: 60px;">
-                <div class="glass-card">
+            <div class="grid-3 reveal reveal-up delay-200" style="margin-top: 60px;">
+                <div class="glass-card hover-lift">
                     <h3>Biết mình là ai</h3>
                     <p>Định vị rõ ràng, khách hàng nhớ và tin tưởng.</p>
                 </div>
@@ -138,8 +150,8 @@
     <section id="outcomes" class="testimonials">
         <div class="container">
             <h2 class="section-title">Sau 3 ngày, bạn sẽ có gì?</h2>
-            <div class="testimonial-grid">
-                <div class="testimonial-card">
+            <div class="testimonial-grid reveal reveal-up">
+                <div class="testimonial-card hover-lift">
                     <ul class="outcome-list">
                         <li>✅ Một câu định vị thương hiệu cá nhân rõ ràng.</li>
                         <li>✅ Một thông điệp giúp khách hàng hiểu và tin bạn.</li>
@@ -152,7 +164,7 @@
                         <li>✅ Công thức kéo khách hàng từ video về inbox.</li>
                     </ul>
                 </div>
-                <div class="testimonial-card">
+                <div class="testimonial-card hover-lift">
                     <ul class="outcome-list">
                         <li>✅ Nắm rõ cấu trúc video ngắn chuẩn.</li>
                         <li>✅ Kỹ năng quay, chụp, dựng bằng điện thoại.</li>
@@ -167,16 +179,28 @@
     <!-- ==================== TARGET AUDIENCE ==================== -->
     <section id="audience" class="features">
         <div class="container">
-            <h2 class="section-title">Chương trình này dành cho ai?</h2>
-            <ul class="check-list">
-                <li>Chủ shop, chủ hộ kinh doanh, người bán hàng nhỏ.</li>
-                <li>Người kinh doanh truyền thống muốn chuyển mình lên online.</li>
-                <li>Người có sản phẩm/dịch vụ thật nhưng chưa biết làm nội dung.</li>
-                <li>Người từng bán online nhưng chưa hiệu quả.</li>
-                <li>Người có chuyên môn muốn xây thương hiệu cá nhân.</li>
-                <li>Người ngại lên hình nhưng vẫn muốn thay đổi.</li>
-                <li>Người không muốn làm KOL, chỉ muốn bán hàng tốt hơn bằng niềm tin.</li>
-            </ul>
+            <div class="feature-row reveal reveal-up">
+                <div class="feature-content">
+                    <h2 class="feature-title">Chương trình này dành cho ai?</h2>
+                    <ul class="benefit-list">
+                        <li>Chủ shop, chủ hộ kinh doanh, người bán hàng nhỏ.</li>
+                        <li>Người kinh doanh truyền thống muốn chuyển mình lên online.</li>
+                        <li>Người có sản phẩm/dịch vụ thật nhưng chưa biết làm nội dung.</li>
+                        <li>Người từng bán online nhưng chưa hiệu quả.</li>
+                        <li>Người có chuyên môn muốn xây thương hiệu cá nhân.</li>
+                        <li>Người ngại lên hình nhưng vẫn muốn thay đổi.</li>
+                        <li>Người không muốn làm KOL, chỉ muốn bán hàng tốt hơn bằng niềm tin.</li>
+                    </ul>
+                </div>
+                <div class="feature-visual" data-category="audience">
+                    <div class="slider-track">
+                        <!-- Ảnh sẽ được nạp tự động từ thư mục /audience -->
+                    </div>
+                    <button class="slide-btn prev">←</button>
+                    <button class="slide-btn next">→</button>
+                    <div class="slider-dots"></div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -193,9 +217,9 @@
     <section id="curriculum" class="curriculum">
         <div class="container">
             <h2 class="section-title">Hành trình 3 ngày — 6 buổi thực chiến</h2>
-            <div class="curriculum-grid">
+            <div class="curriculum-grid reveal reveal-up">
                 <!-- DAY 1 -->
-                <div class="day-card">
+                <div class="day-card hover-lift">
                     <div class="day-label">Ngày 1</div>
                     <h3>Biết mình là ai — Dám xuất hiện</h3>
                     <ul>
@@ -204,7 +228,7 @@
                     </ul>
                 </div>
                 <!-- DAY 2 -->
-                <div class="day-card">
+                <div class="day-card hover-lift">
                     <div class="day-label">Ngày 2</div>
                     <h3>Biến công việc thật thành nội dung thật</h3>
                     <ul>
@@ -213,7 +237,7 @@
                     </ul>
                 </div>
                 <!-- DAY 3 -->
-                <div class="day-card">
+                <div class="day-card hover-lift">
                     <div class="day-label">Ngày 3</div>
                     <h3>Biến nội dung thành inbox — doanh thu</h3>
                     <ul>
@@ -256,20 +280,20 @@
     <section id="case-study" class="testimonials">
         <div class="container">
             <h2 class="section-title">Học viên đã chuyển đổi như thế nào?</h2>
-            <div class="testimonial-grid">
-                <div class="testimonial-card">
+            <div class="testimonial-grid reveal reveal-up">
+                <div class="testimonial-card hover-lift">
                     <h3>Từ ngại lên hình đến có video đầu tiên</h3>
                     <p>Kết quả: Bắt đầu nhận bình luận / inbox từ khách hàng thực tế.</p>
                 </div>
-                <div class="testimonial-card">
+                <div class="testimonial-card hover-lift">
                     <h3>Từ mờ nhạt đến định vị rõ ràng</h3>
                     <p>Kết quả: Tư vấn dễ hơn, chốt đơn thuận lợi hơn nhờ niềm tin.</p>
                 </div>
-                <div class="testimonial-card">
+                <div class="testimonial-card hover-lift">
                     <h3>Từ video có lượt xem nhưng không ra đơn</h3>
                     <p>Kết quả: Khách hàng nhắn tin hỏi tư vấn, hỏi giá và đặt hàng từ nội dung.</p>
                 </div>
-                <div class="testimonial-card">
+                <div class="testimonial-card hover-lift">
                     <h3>Từ đăng bài rời rạc đến có lịch nội dung</h3>
                     <p>Kết quả: Nội dung đều hơn, khách hàng hiểu và nhớ thương hiệu hơn.</p>
                 </div>
@@ -280,32 +304,56 @@
     <!-- ==================== DIFFERENTIATION ==================== -->
     <section id="diff" class="features">
         <div class="container">
-            <h2 class="section-title">Điều gì làm chương trình này khác biệt?</h2>
-            <ul class="check-list">
-                <li>Không dạy bạn trở thành KOL.</li>
-                <li>Không bắt bạn diễn hay làm màu.</li>
-                <li>Không chỉ học quay dựng.</li>
-                <li>Không học xong rồi để đó – có kế hoạch 30 ngày hành động sau chương trình.</li>
-                <li>Có case study thật.</li>
-                <li>Bảo trợ tài liệu, template, kịch bản sau lớp.</li>
-            </ul>
+            <div class="feature-row reveal reveal-up">
+                <div class="feature-content">
+                    <h2 class="feature-title">Điều gì làm chương trình này khác biệt?</h2>
+                    <ul class="benefit-list">
+                        <li>Không dạy bạn trở thành KOL.</li>
+                        <li>Không bắt bạn diễn hay làm màu.</li>
+                        <li>Không chỉ học quay dựng.</li>
+                        <li>Không học xong rồi để đó – có kế hoạch 30 ngày hành động sau chương trình.</li>
+                        <li>Có case study thật.</li>
+                        <li>Bảo trợ tài liệu, template, kịch bản sau lớp.</li>
+                    </ul>
+                </div>
+                <div class="feature-visual" data-category="diff">
+                    <div class="slider-track">
+                        <!-- Ảnh sẽ được nạp tự động từ thư mục /diff -->
+                    </div>
+                    <button class="slide-btn prev">←</button>
+                    <button class="slide-btn next">→</button>
+                    <div class="slider-dots"></div>
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- ==================== BONUS / MATERIAL ==================== -->
     <section id="bonus" class="features">
         <div class="container">
-            <h2 class="section-title">Bạn sẽ nhận được thêm</h2>
-            <ul class="check-list">
-                <li>Template định vị thương hiệu cá nhân.</li>
-                <li>Mẫu bio cá nhân.</li>
-                <li>Bảng bóc tách ý tưởng nội dung.</li>
-                <li>Bộ 5 trụ cột nội dung.</li>
-                <li>Mẫu lịch nội dung 30 ngày.</li>
-                <li>Mẫu kịch bản video ngắn.</li>
-                <li>Mẫu CTA kéo inbox.</li>
-                <li>Bảng đo hiệu quả nội dung và inbox.</li>
-            </ul>
+            <div class="feature-row reveal reveal-up">
+                <div class="feature-content">
+                    <h2 class="feature-title">Bạn sẽ nhận được thêm</h2>
+                    <ul class="benefit-list">
+                        <li>Template định vị thương hiệu cá nhân.</li>
+                        <li>Mẫu bio cá nhân.</li>
+                        <li>Bảng bóc tách ý tưởng nội dung.</li>
+                        <li>Bộ 5 trụ cột nội dung.</li>
+                        <li>Mẫu lịch nội dung 30 ngày.</li>
+                        <li>Mẫu kịch bản video ngắn.</li>
+                        <li>Mẫu CTA kéo inbox.</li>
+                        <li>Bảng đo hiệu quả nội dung và inbox.</li>
+                    </ul>
+                </div>
+                <div class="feature-visual" data-category="bonus">
+                    <div class="slider-track">
+                        <!-- Ảnh sẽ được nạp tự động từ thư mục /bonus -->
+                    </div>
+                    <button class="slide-btn prev">←</button>
+                    <button class="slide-btn next">→</button>
+                    <div class="slider-dots"></div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -313,7 +361,7 @@
     <section id="pricing" class="pricing">
         <div class="container">
             <h2 class="section-title">Thông tin chương trình</h2>
-            <div class="pricing-card">
+            <div class="pricing-card reveal reveal-up hover-lift">
                 <div class="pricing-visual">
                     <div class="pricing-glow"></div>
                     <h3>Ưu đãi tháng 5</h3>
@@ -408,6 +456,9 @@
     </div>
 </footer>
 
+<button id="back-to-top" class="back-to-top" aria-label="Back to Top"></button>
+
+<script src="src/js/main.js"></script>
 </div>
 </body>
 </html>

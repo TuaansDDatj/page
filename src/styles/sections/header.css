@@ -19,6 +19,22 @@
     width: 100%;
 }
 
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--text-main);
+    text-decoration: none;
+    letter-spacing: -0.02em;
+    user-select: none;
+    transition: transform 0.2s ease;
+    display: block;
+    line-height: 1;
+}
+
+.logo:active {
+    transform: scale(0.98); /* Hiệu ứng nhấn nhẹ tại chỗ thay vì bị đẩy */
+}
+
 .nav-left, .nav-right {
     display: flex;
     align-items: center;
