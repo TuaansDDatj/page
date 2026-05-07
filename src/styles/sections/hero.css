@@ -1,41 +1,12 @@
-/* ==== Tổng quan khoảng cách giữa các section ==== */
-
 /* Section container chung */
 .section {
-    padding: 80px 0; /* khoảng cách trên và dưới mỗi section */
+    padding: var(--section-padding);
     width: 100%;
 }
 
-/* Đánh dấu các section trong HTML (thêm class "section") */
-/* VD: <section id="pain" class="section features"> ... */
-
-/* Điều chỉnh khoảng cách trong Hero */
-.hero {
-    padding-top: 140px; /* tăng không gian trên */
-    padding-bottom: 120px;
-}
-
-.badge-new {
-    margin-bottom: 24px; /* giảm chút để gần tiêu đề hơn */
-}
-
-.hero-title {
-    margin-bottom: 24px; /* đồng nhất với các phần khác */
-}
-
-.hero-desc {
-    margin-bottom: 36px; /* giảm nhẹ */
-}
-
-.hero-actions {
-    margin-bottom: 48px; /* khoảng cách giữa CTA và phần hình */
-}
-
-/* Điều chỉnh khoảng cách cho các section nội dung (features, themes, testimonials, curriculum, …) */
+/* Điều chỉnh khoảng cách cho các section nội dung */
 .features, .themes, .testimonials, .curriculum, .faq, .pricing, .bonus, .diff, .final-cta {
-    margin-top: 0; /* loại bỏ margin thừa nếu có */
-    padding-top: 80px;
-    padding-bottom: 80px;
+    padding: var(--section-padding);
 }
 
 /* Responsive adjustments giảm khoảng cách trên mobile */
@@ -88,7 +59,7 @@
 
 .hero {
     position: relative;
-    padding: 160px 0 120px;
+    padding: 100px 0 60px;
     text-align: center;
     overflow: hidden;
     background-color: var(--bg-dark);

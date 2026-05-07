@@ -95,6 +95,11 @@ h1, h2, h3 {
     font-weight: 700;
     letter-spacing: -0.04em;
     color: #ffffff;
+    text-wrap: balance; /* Tự động cân đối các dòng tiêu đề */
+}
+
+p {
+    text-wrap: pretty; /* Tránh rớt chữ lẻ loi ở cuối đoạn văn */
 }
 
 .section-title {
